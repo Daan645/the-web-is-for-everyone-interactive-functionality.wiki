@@ -7,7 +7,7 @@ In dit project ga ik anders aan de slag dat ik normaal doe. Hier lees je precies
 ### Progressive enhancement
 Progressive Enhancement is een (coding) strategy waarmee je er voor kan zorgen dat je website het altijd doet.
 
-![image](https://github.com/Daan645/progressive-enhancement/assets/54812898/5d61e8d8-c657-4a59-950e-9516916b33f5)
+![image](https://github.com/Daan645/the-web-is-for-everyone-interactive-functionality/assets/54812898/6d120539-df45-4044-9a0d-c84e0a4f98ae)
 
 
 1 Eerst bouw ik de core functie in HTML zodat deze altijd werkt.
